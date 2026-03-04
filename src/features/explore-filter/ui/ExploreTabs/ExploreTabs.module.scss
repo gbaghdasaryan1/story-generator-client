@@ -1,0 +1,53 @@
+@import '@/app/styles/variables';
+
+.tabs {
+  display: flex;
+  gap: $spacing-md;
+  padding: $spacing-md 0;
+  border-bottom: 2px solid $dark-border;
+  overflow-x: auto;
+
+  @media (max-width: 768px) {
+    gap: $spacing-sm;
+  }
+}
+
+.tab {
+  padding: $spacing-sm $spacing-lg;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: $dark-text-secondary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  cursor: pointer;
+  transition: all $transition-fast;
+  white-space: nowrap;
+  margin-bottom: -2px;
+
+  &:hover {
+    color: $dark-text-primary;
+  }
+
+  &.active {
+    color: $dark-accent-primary;
+    border-bottom-color: $dark-accent-primary;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, $dark-accent-primary, $dark-accent-secondary);
+      box-shadow: 0 0 8px rgba(124, 58, 237, 0.5);
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: $spacing-sm $spacing-md;
+    font-size: $font-size-sm;
+  }
+}

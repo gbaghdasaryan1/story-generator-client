@@ -1,0 +1,148 @@
+@import '@/app/styles/variables';
+
+.features {
+  width: 100%;
+  padding: 120px $spacing-lg;
+  background-color: var(--bg-primary);
+
+  @media (max-width: 768px) {
+    padding: 80px $spacing-md;
+  }
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: $spacing-3xl;
+
+  @media (max-width: 768px) {
+    margin-bottom: $spacing-2xl;
+  }
+}
+
+.title {
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-lg 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-3xl;
+  }
+
+  @media (max-width: 480px) {
+    font-size: $font-size-2xl;
+  }
+}
+
+.gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: $font-size-lg;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-base;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: $spacing-xl;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: $spacing-lg;
+  }
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: $spacing-2xl;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-xl;
+  transition: all $transition-base;
+
+  &:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-primary);
+    box-shadow: 0 20px 40px rgba(124, 58, 237, 0.15);
+    
+    .iconWrapper {
+      transform: scale(1.1);
+      background: var(--gradient-primary);
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: $spacing-xl;
+  }
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin-bottom: $spacing-lg;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-lg;
+  transition: all $transition-base;
+
+  @media (max-width: 768px) {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+.icon {
+  font-size: 2.5rem;
+  line-height: 1;
+
+  @media (max-width: 768px) {
+    font-size: 2rem;
+  }
+}
+
+.cardTitle {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semibold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-md 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-xl;
+  }
+}
+
+.cardDescription {
+  font-size: $font-size-base;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-sm;
+  }
+}

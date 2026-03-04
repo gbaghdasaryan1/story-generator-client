@@ -1,0 +1,92 @@
+@import '@/app/styles/variables';
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: $spacing-md;
+  margin-top: $spacing-2xl;
+
+  @media (max-width: 768px) {
+    gap: $spacing-sm;
+  }
+}
+
+.button {
+  padding: $spacing-sm $spacing-lg;
+  background: $dark-bg-surface;
+  border: 1px solid $dark-border;
+  border-radius: $radius-md;
+  color: $dark-text-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover:not(:disabled) {
+    background: $dark-bg-elevated;
+    border-color: $dark-accent-primary;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  @media (max-width: 768px) {
+    padding: $spacing-sm $spacing-md;
+    font-size: $font-size-xs;
+  }
+}
+
+.pages {
+  display: flex;
+  gap: $spacing-xs;
+}
+
+.pageButton {
+  min-width: 40px;
+  height: 40px;
+  padding: $spacing-sm;
+  background: $dark-bg-surface;
+  border: 1px solid $dark-border;
+  border-radius: $radius-md;
+  color: $dark-text-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover {
+    background: $dark-bg-elevated;
+    border-color: $dark-accent-primary;
+  }
+
+  &.active {
+    background: linear-gradient(135deg, $dark-accent-primary, $dark-accent-secondary);
+    border-color: transparent;
+    color: $dark-text-primary;
+  }
+
+  @media (max-width: 768px) {
+    min-width: 32px;
+    height: 32px;
+    font-size: $font-size-xs;
+  }
+}
+
+.ellipsis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  color: $dark-text-muted;
+  font-size: $font-size-sm;
+
+  @media (max-width: 768px) {
+    min-width: 32px;
+    height: 32px;
+    font-size: $font-size-xs;
+  }
+}

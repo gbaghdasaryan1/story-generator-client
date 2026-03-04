@@ -1,0 +1,66 @@
+@import '@/app/styles/variables';
+
+.faq {
+  padding: $spacing-4xl $spacing-xl;
+  background-color: var(--bg-surface);
+
+  @media (max-width: 768px) {
+    padding: $spacing-3xl $spacing-lg;
+  }
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  text-align: center;
+  margin: 0 0 $spacing-3xl 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-2xl;
+  }
+}
+
+.highlight {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.questions {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.item {
+  padding: $spacing-xl;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-lg;
+  transition: border-color 0.2s ease;
+
+  &:hover {
+    border-color: var(--accent-primary);
+  }
+}
+
+.question {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-sm 0;
+}
+
+.answer {
+  font-size: $font-size-base;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}

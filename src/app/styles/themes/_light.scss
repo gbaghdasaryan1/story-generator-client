@@ -1,0 +1,53 @@
+@import '../variables';
+
+// ============================================
+// LIGHT THEME (Placeholder for future expansion)
+// ============================================
+
+.theme-light {
+  // Background Colors
+  --bg-primary: #{$light-bg-primary};
+  --bg-surface: #{$light-bg-surface};
+  --bg-elevated: #{$light-bg-elevated};
+
+  // Accent Colors
+  --accent-primary: #{$light-accent-primary};
+  --accent-secondary: #{$light-accent-secondary};
+  --accent-primary-hover: #8B5CF6;
+  --accent-secondary-hover: #2563EB;
+
+  // Text Colors
+  --text-primary: #{$light-text-primary};
+  --text-secondary: #{$light-text-secondary};
+  --text-muted: #{$light-text-muted};
+
+  // UI Elements
+  --border-color: #{$light-border};
+  --border-hover: #D1D5DB;
+
+  // Status Colors
+  --success: #{$light-success};
+  --error: #{$light-error};
+  --warning: #{$light-warning};
+  --info: #{$light-accent-secondary};
+
+  // Interactive States
+  --hover-overlay: rgba(0, 0, 0, 0.05);
+  --active-overlay: rgba(0, 0, 0, 0.1);
+  --disabled-bg: #F3F4F6;
+  --disabled-text: #9CA3AF;
+
+  // Gradients
+  --gradient-primary: linear-gradient(135deg, #{$light-accent-primary} 0%, #{$light-accent-secondary} 100%);
+  --gradient-surface: linear-gradient(180deg, #{$light-bg-surface} 0%, #{$light-bg-primary} 100%);
+
+  // Shadows
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+  --shadow-glow: 0 0 20px rgba(124, 58, 237, 0.15);
+
+  // Color Scheme
+  color-scheme: light;
+}

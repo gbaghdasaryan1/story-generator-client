@@ -1,0 +1,99 @@
+@import '@/app/styles/variables';
+
+.profileSettings {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3xl;
+}
+
+// Section
+.section {
+  padding: $spacing-2xl;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-lg;
+}
+
+.sectionTitle {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-sm 0;
+}
+
+.sectionDescription {
+  font-size: $font-size-base;
+  color: var(--text-secondary);
+  margin: 0 0 $spacing-xl 0;
+}
+
+// Form
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xl;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: var(--text-primary);
+}
+
+.successMessage {
+  padding: $spacing-md;
+  background-color: rgba(34, 197, 94, 0.1);
+  border: 1px solid var(--success);
+  border-radius: $radius-md;
+  color: var(--success);
+  font-size: $font-size-sm;
+  text-align: center;
+}
+
+// Theme Toggle
+.themeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-lg;
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.themeInfo {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.themeLabel {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: var(--text-secondary);
+}
+
+.themeValue {
+  font-size: $font-size-base;
+  color: var(--text-primary);
+}
+
+// Danger Button
+.dangerButton {
+  border-color: var(--error) !important;
+  color: var(--error) !important;
+
+  &:hover {
+    background-color: rgba(239, 68, 68, 0.1) !important;
+  }
+}

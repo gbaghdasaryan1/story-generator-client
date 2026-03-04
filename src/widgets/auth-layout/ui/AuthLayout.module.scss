@@ -1,0 +1,111 @@
+@import '@/app/styles/variables';
+
+.layout {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-2xl $spacing-lg;
+  background-color: var(--bg-primary);
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    padding: $spacing-xl $spacing-md;
+  }
+}
+
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(
+    circle,
+    rgba(124, 58, 237, 0.12) 0%,
+    rgba(59, 130, 246, 0.06) 40%,
+    transparent 70%
+  );
+  filter: blur(70px);
+  pointer-events: none;
+  animation: subtlePulse 6s ease-in-out infinite;
+
+  @media (max-width: 768px) {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 0.5;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-2xl;
+  width: 100%;
+  max-width: 480px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: transform $transition-fast;
+  margin-bottom: $spacing-lg;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  @media (max-width: 480px) {
+    font-size: $font-size-xl;
+  }
+}
+
+.logoIcon {
+  font-size: $font-size-3xl;
+
+  @media (max-width: 480px) {
+    font-size: $font-size-2xl;
+  }
+}
+
+.logoText {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.content {
+  width: 100%;
+}
+
+.footer {
+  margin-top: $spacing-xl;
+  text-align: center;
+}
+
+.footerText {
+  font-size: $font-size-xs;
+  color: var(--text-muted);
+  margin: 0;
+}

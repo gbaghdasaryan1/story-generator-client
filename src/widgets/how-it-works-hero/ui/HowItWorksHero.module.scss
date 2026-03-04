@@ -1,0 +1,177 @@
+@import '@/app/styles/variables';
+
+.hero {
+  padding: $spacing-4xl $spacing-xl;
+  background: radial-gradient(
+    ellipse 80% 50% at 50% -20%,
+    rgba(124, 58, 237, 0.15),
+    transparent
+  );
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    padding: $spacing-3xl $spacing-lg;
+  }
+}
+
+.glow {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(124, 58, 237, 0.12) 0%,
+    rgba(59, 130, 246, 0.06) 35%,
+    transparent 70%
+  );
+  filter: blur(80px);
+  pointer-events: none;
+  animation: ambientGlow 6s ease-in-out infinite;
+
+  @media (max-width: 768px) {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+@keyframes ambientGlow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content {
+  text-align: center;
+  margin-bottom: $spacing-4xl;
+}
+
+.title {
+  font-size: $font-size-5xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-xl 0;
+  line-height: 1.2;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-3xl;
+  }
+}
+
+.highlight {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.description {
+  font-size: $font-size-xl;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-base;
+  }
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: $spacing-4xl;
+
+  @media (max-width: 968px) {
+    gap: $spacing-2xl;
+  }
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-xl;
+  padding: $spacing-2xl;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-lg;
+  transition: all 0.3s ease;
+
+  &:hover {
+    border-color: var(--accent-primary);
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.1);
+    transform: translateY(-4px);
+  }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: $spacing-md;
+  }
+}
+
+.stepNumber {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  color: white;
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  flex-shrink: 0;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.3);
+}
+
+.stepContent {
+  flex: 1;
+}
+
+.stepTitle {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-md 0;
+}
+
+.stepDescription {
+  font-size: $font-size-base;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.stepConnector {
+  width: 4px;
+  height: $spacing-xl;
+  background: var(--gradient-primary);
+  margin: 0 auto;
+  opacity: 0.3;
+
+  @media (max-width: 968px) {
+    display: none;
+  }
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+  margin-top: $spacing-3xl;
+}

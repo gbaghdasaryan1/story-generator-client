@@ -1,0 +1,112 @@
+@import '@/app/styles/variables';
+
+.filterBar {
+  display: flex;
+  gap: $spacing-lg;
+  padding: $spacing-lg;
+  background: $dark-bg-surface;
+  border: 1px solid $dark-border;
+  border-radius: $radius-lg;
+  align-items: center;
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+}
+
+.searchSection {
+  flex: 1;
+  min-width: 250px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+.searchInput {
+  width: 100%;
+  padding: $spacing-sm $spacing-md;
+  background: $dark-bg-primary;
+  border: 1px solid $dark-border;
+  border-radius: $radius-md;
+  color: $dark-text-primary;
+  font-size: $font-size-sm;
+  transition: border-color $transition-fast;
+
+  &::placeholder {
+    color: $dark-text-muted;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $dark-accent-primary;
+  }
+}
+
+.filtersSection {
+  display: flex;
+  gap: $spacing-sm;
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    flex-direction: column;
+  }
+}
+
+.select {
+  padding: $spacing-sm $spacing-md;
+  background: $dark-bg-primary;
+  border: 1px solid $dark-border;
+  border-radius: $radius-md;
+  color: $dark-text-primary;
+  font-size: $font-size-sm;
+  cursor: pointer;
+  transition: border-color $transition-fast;
+
+  &:focus {
+    outline: none;
+    border-color: $dark-accent-primary;
+  }
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.actionSection {
+  margin-left: auto;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.createButton {
+  padding: $spacing-sm $spacing-lg;
+  background: linear-gradient(135deg, $dark-accent-primary, $dark-accent-secondary);
+  border: none;
+  border-radius: $radius-md;
+  color: $dark-text-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+  transition: transform $transition-fast, box-shadow $transition-fast;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}

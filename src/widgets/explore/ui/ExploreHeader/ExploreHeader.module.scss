@@ -1,0 +1,32 @@
+@import '@/app/styles/variables';
+
+.header {
+  margin-bottom: $spacing-xl;
+  text-align: center;
+}
+
+.title {
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-bold;
+  color: $dark-text-primary;
+  margin-bottom: $spacing-md;
+  background: linear-gradient(135deg, $dark-accent-primary, $dark-accent-secondary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-3xl;
+  }
+}
+
+.description {
+  font-size: $font-size-lg;
+  color: $dark-text-secondary;
+  max-width: 700px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-base;
+  }
+}

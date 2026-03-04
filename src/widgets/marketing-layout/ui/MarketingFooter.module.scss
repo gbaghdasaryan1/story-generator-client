@@ -1,0 +1,112 @@
+@import '@/app/styles/variables';
+
+.footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-color);
+  margin-top: $spacing-4xl;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: $spacing-3xl $spacing-xl $spacing-xl;
+
+  @media (max-width: 768px) {
+    padding: $spacing-2xl $spacing-lg $spacing-lg;
+  }
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: $spacing-3xl;
+  margin-bottom: $spacing-3xl;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: $spacing-2xl;
+    margin-bottom: $spacing-2xl;
+  }
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.logoIcon {
+  font-size: $font-size-2xl;
+}
+
+.logoText {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tagline {
+  font-size: $font-size-sm;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 300px;
+  margin: 0;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-2xl;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+    gap: $spacing-xl;
+  }
+}
+
+.linkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.linkTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 $spacing-xs 0;
+}
+
+.link {
+  font-size: $font-size-sm;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: var(--accent-primary);
+  }
+}
+
+.bottom {
+  padding-top: $spacing-xl;
+  border-top: 1px solid var(--border-color);
+}
+
+.copyright {
+  font-size: $font-size-sm;
+  color: var(--text-muted);
+  text-align: center;
+  margin: 0;
+}

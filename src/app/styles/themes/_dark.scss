@@ -1,0 +1,55 @@
+@import '../variables';
+
+// ============================================
+// DARK AI PREMIUM THEME
+// Modern AI SaaS look with deep dark backgrounds
+// and electric violet accents
+// ============================================
+
+.theme-dark {
+  // Background Colors
+  --bg-primary: #{$dark-bg-primary};
+  --bg-surface: #{$dark-bg-surface};
+  --bg-elevated: #{$dark-bg-elevated};
+
+  // Accent Colors
+  --accent-primary: #{$dark-accent-primary};
+  --accent-secondary: #{$dark-accent-secondary};
+  --accent-primary-hover: #8B5CF6;
+  --accent-secondary-hover: #2563EB;
+
+  // Text Colors
+  --text-primary: #{$dark-text-primary};
+  --text-secondary: #{$dark-text-secondary};
+  --text-muted: #{$dark-text-muted};
+
+  // UI Elements
+  --border-color: #{$dark-border};
+  --border-hover: #374151;
+
+  // Status Colors
+  --success: #{$dark-success};
+  --error: #{$dark-error};
+  --warning: #{$dark-warning};
+  --info: #{$dark-accent-secondary};
+
+  // Interactive States
+  --hover-overlay: rgba(255, 255, 255, 0.05);
+  --active-overlay: rgba(255, 255, 255, 0.1);
+  --disabled-bg: #1F2937;
+  --disabled-text: #4B5563;
+
+  // Gradients
+  --gradient-primary: linear-gradient(135deg, #{$dark-accent-primary} 0%, #{$dark-accent-secondary} 100%);
+  --gradient-surface: linear-gradient(180deg, #{$dark-bg-surface} 0%, #{$dark-bg-primary} 100%);
+
+  // Shadows
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 20px rgba(124, 58, 237, 0.3);
+
+  // Color Scheme
+  color-scheme: dark;
+}

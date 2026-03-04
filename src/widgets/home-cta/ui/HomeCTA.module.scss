@@ -1,0 +1,126 @@
+@import '@/app/styles/variables';
+
+.cta {
+  position: relative;
+  width: 100%;
+  padding: 120px $spacing-lg;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+
+  @media (max-width: 768px) {
+    padding: 80px $spacing-md;
+  }
+}
+
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(124, 58, 237, 0.2) 0%,
+    rgba(59, 130, 246, 0.1) 40%,
+    transparent 70%
+  );
+  filter: blur(60px);
+  pointer-events: none;
+
+  @media (max-width: 768px) {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: $spacing-xl;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: $spacing-3xl;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-xl;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+
+  @media (max-width: 768px) {
+    padding: $spacing-2xl $spacing-lg;
+  }
+}
+
+.headline {
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin: 0;
+
+  @media (max-width: 1024px) {
+    font-size: $font-size-3xl;
+  }
+
+  @media (max-width: 768px) {
+    font-size: $font-size-2xl;
+  }
+
+  @media (max-width: 480px) {
+    font-size: $font-size-xl;
+  }
+}
+
+.description {
+  font-size: $font-size-lg;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-base;
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-lg $spacing-3xl;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  border-radius: $radius-lg;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all $transition-base;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
+  min-width: 240px;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(124, 58, 237, 0.45);
+  }
+
+  &:active {
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    padding: $spacing-md $spacing-xl;
+    font-size: $font-size-lg;
+    min-width: auto;
+  }
+}

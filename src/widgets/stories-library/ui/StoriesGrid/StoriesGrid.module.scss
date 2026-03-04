@@ -1,0 +1,242 @@
+@import '@/app/styles/variables';
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-xl;
+  margin-bottom: $spacing-2xl;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: $spacing-lg;
+  }
+}
+
+.card {
+  background: $dark-bg-surface;
+  border: 1px solid $dark-border;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  cursor: pointer;
+  transition: all $transition-base;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(124, 58, 237, 0.2);
+    border-color: $dark-accent-primary;
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $spacing-md;
+}
+
+.cardTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $dark-text-primary;
+  margin: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.deleteButton {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  color: $dark-text-muted;
+  font-size: $font-size-xl;
+  cursor: pointer;
+  transition: color $transition-fast;
+  flex-shrink: 0;
+  margin-left: $spacing-sm;
+
+  &:hover {
+    color: $dark-error;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.cardBody {
+  margin-bottom: $spacing-md;
+}
+
+.cardMeta {
+  display: flex;
+  gap: $spacing-sm;
+  flex-wrap: wrap;
+  margin-bottom: $spacing-sm;
+}
+
+.statusBadge {
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  text-transform: capitalize;
+}
+
+.statusCompleted {
+  background: rgba(34, 197, 94, 0.1);
+  color: $dark-success;
+}
+
+.statusGenerating {
+  background: rgba(245, 158, 11, 0.1);
+  color: $dark-warning;
+}
+
+.statusDraft {
+  background: rgba(59, 130, 246, 0.1);
+  color: $dark-accent-secondary;
+}
+
+.statusError {
+  background: rgba(239, 68, 68, 0.1);
+  color: $dark-error;
+}
+
+.genreBadge {
+  padding: $spacing-xs $spacing-sm;
+  background: rgba(124, 58, 237, 0.1);
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $dark-accent-primary;
+  text-transform: capitalize;
+}
+
+.wordCount {
+  font-size: $font-size-sm;
+  color: $dark-text-secondary;
+  margin: 0;
+}
+
+.cardFooter {
+  padding-top: $spacing-md;
+  border-top: 1px solid $dark-border;
+}
+
+.date {
+  font-size: $font-size-xs;
+  color: $dark-text-muted;
+}
+
+// Skeleton Loading
+.skeleton {
+  background: $dark-bg-surface;
+  border: 1px solid $dark-border;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeletonHeader {
+  height: 24px;
+  width: 70%;
+  background: $dark-bg-elevated;
+  border-radius: $radius-sm;
+  margin-bottom: $spacing-md;
+}
+
+.skeletonBody {
+  margin-bottom: $spacing-md;
+}
+
+.skeletonLine {
+  height: 16px;
+  background: $dark-bg-elevated;
+  border-radius: $radius-sm;
+  margin-bottom: $spacing-sm;
+
+  &:last-child {
+    width: 50%;
+  }
+}
+
+.skeletonFooter {
+  height: 14px;
+  width: 40%;
+  background: $dark-bg-elevated;
+  border-radius: $radius-sm;
+  margin-top: $spacing-md;
+  padding-top: $spacing-md;
+  border-top: 1px solid $dark-border;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+// Empty State
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-4xl $spacing-xl;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 64px;
+  margin-bottom: $spacing-lg;
+  opacity: 0.5;
+}
+
+.emptyTitle {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: $dark-text-primary;
+  margin-bottom: $spacing-sm;
+}
+
+.emptyDescription {
+  font-size: $font-size-base;
+  color: $dark-text-secondary;
+  margin-bottom: $spacing-xl;
+  max-width: 400px;
+}
+
+.emptyButton {
+  padding: $spacing-md $spacing-xl;
+  background: linear-gradient(135deg, $dark-accent-primary, $dark-accent-secondary);
+  border: none;
+  border-radius: $radius-md;
+  color: $dark-text-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+  transition: transform $transition-fast, box-shadow $transition-fast;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(124, 58, 237, 0.3);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}

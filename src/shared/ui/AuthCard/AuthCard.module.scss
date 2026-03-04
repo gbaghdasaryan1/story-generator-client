@@ -1,0 +1,43 @@
+@import '@/app/styles/variables';
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  padding: $spacing-3xl;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-xl;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+
+  @media (max-width: 480px) {
+    padding: $spacing-2xl $spacing-lg;
+  }
+}
+
+.header {
+  margin-bottom: $spacing-2xl;
+  text-align: center;
+}
+
+.title {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-sm 0;
+
+  @media (max-width: 480px) {
+    font-size: $font-size-2xl;
+  }
+}
+
+.subtitle {
+  font-size: $font-size-base;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}

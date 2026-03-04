@@ -1,0 +1,126 @@
+@import '@/app/styles/variables';
+
+.about {
+  padding: $spacing-4xl $spacing-xl;
+
+  @media (max-width: 768px) {
+    padding: $spacing-3xl $spacing-lg;
+  }
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: $spacing-4xl;
+  padding-bottom: $spacing-3xl;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.title {
+  font-size: $font-size-5xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0 0 $spacing-lg 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-3xl;
+  }
+}
+
+.highlight {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: $font-size-xl;
+  color: var(--text-secondary);
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: $font-size-base;
+  }
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3xl;
+  margin-bottom: $spacing-4xl;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.sectionIcon {
+  font-size: 3rem;
+  margin-bottom: $spacing-sm;
+}
+
+.sectionTitle {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.sectionText {
+  font-size: $font-size-base;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.values {
+  padding: $spacing-3xl;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: $radius-lg;
+}
+
+.valuesTitle {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  color: var(--text-primary);
+  text-align: center;
+  margin: 0 0 $spacing-2xl 0;
+}
+
+.valueGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-xl;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.value {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.valueName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: var(--accent-primary);
+  margin: 0;
+}
+
+.valueDescription {
+  font-size: $font-size-sm;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}

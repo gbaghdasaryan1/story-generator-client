@@ -1,0 +1,15 @@
+@import '@/app/styles/variables';
+
+.library {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: $spacing-xl;
+
+  @media (max-width: 768px) {
+    padding: $spacing-lg;
+  }
+}
+
+.content {
+  margin-top: $spacing-xl;
+}

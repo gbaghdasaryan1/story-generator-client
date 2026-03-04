@@ -1,0 +1,19 @@
+@import '@/app/styles/variables';
+
+.explore {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: $spacing-xl;
+
+  @media (max-width: 768px) {
+    padding: $spacing-lg;
+  }
+}
+
+.filterSection {
+  margin: $spacing-xl 0;
+}
+
+.content {
+  margin-top: $spacing-xl;
+}
